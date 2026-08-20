@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J.C. Drukreinigers | Drukreiniging Groningen</title>
+  <meta name="description" content="J.C. Drukreinigers in Groningen. Professionele drukreiniging voor terrassen, bestrating en buitenoppervlakken. Vraag een offerte aan.">
+  <meta name="theme-color" content="#07141d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy:#07141d;
+      --navy2:#0c202c;
+      --blue:#25b8e6;
+      --blue2:#0d9fce;
+      --ice:#eaf8fc;
+      --white:#fff;
+      --paper:#f4f7f8;
+      --text:#10202a;
+      --muted:#667780;
+      --line:#dce5e9;
+      --max:1180px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    html{scroll-behavior:smooth}
+
+    body{
+      font-family:"DM Sans",sans-serif;
+      background:var(--paper);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    img{
+      display:block;
+      width:100%;
+    }
+
+    button,input,textarea,select{
+      font:inherit;
+    }
+
+    .container{
+      width:min(calc(100% - 40px),var(--max));
+      margin:auto;
+    }
+
+    .top-strip{
+      min-height:38px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:8px 20px;
+      background:var(--blue);
+      color:#03121a;
+      font-size:.63rem;
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      text-align:center;
+    }
+
+    header{
+      position:absolute;
+      z-index:20;
+      top:38px;
+      left:0;
+      right:0;
+    }
+
+    .nav{
+      height:88px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#fff;
+    }
+
+    .brand-mark{
+      width:47px;
+      height:47px;
+      display:grid;
+      place-items:center;
+      border:1px solid #ffffff30;
+      background:var(--blue);
+      color:var(--navy);
+      font-family:Manrope,sans-serif;
+      font-size:.75rem;
+      font-weight:900;
+      letter-spacing:-.05em;
+      border-radius:5px;
+    }
+
+    .brand-name{
+      font-family:Manrope,sans-serif;
+      font-size:.86rem;
+      font-weight:800;
+      line-height:1;
+      letter-spacing:-.02em;
+    }
+
+    .brand-name small{
+      display:block;
+      margin-top:5px;
+      color:#9eb0b9;
+      font-family:"DM Sans",sans-serif;
+      font-size:.48rem;
+      font-weight:700;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:31px;
+    }
+
+    .nav-links a{
+      color:#dce7eb;
+      font-size:.65rem;
+      font-weight:700;
+      transition:.2s;
+    }
+
+    .nav-links a:hover{
+      color:var(--blue);
+    }
+
+    .btn{
+      min-height:52px;
+      padding:0 23px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:9px;
+      border:1px solid transparent;
+      border-radius:4px;
+      cursor:pointer;
+      font-size:.63rem;
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      transition:.25s;
+    }
+
+    .btn-blue{
+      background:var(--blue);
+      color:#03131c;
+    }
+
+    .btn-blue:hover{
+      background:#4cc9ee;
+      transform:translateY(-2px);
+      box-shadow:0 14px 30px #25b8e640;
+    }
+
+    .btn-white{
+      background:#fff;
+      color:var(--navy);
+    }
+
+    .btn-outline{
+      border-color:#ffffff3a;
+      color:#fff;
+    }
+
+    .btn-outline:hover{
+      border-color:var(--blue);
+      color:var(--blue);
+    }
+
+    .btn-dark{
+      background:var(--navy);
+      color:#fff;
+    }
+
+    .btn-dark:hover{
+      transform:translateY(-2px);
+      box-shadow:0 15px 30px #07141d25;
+    }
+
+    .menu{
+      display:none;
+      border:0;
+      background:none;
+      color:#fff;
+      font-size:1.5rem;
+    }
+
+    /* HERO */
+
+    .hero{
+      min-height:820px;
+      padding:180px 0 90px;
+      position:relative;
+      overflow:hidden;
+      background:
+        linear-gradient(90deg,#07141df5 0%,#07141de5 43%,#07141d55 100%),
+        url("https://images.unsplash.com/photo-1607400201515-c2c41c07d307?auto=format&fit=crop&w=2200&q=90") center/cover;
+    }
+
+    .hero:before{
+      content:"";
+      position:absolute;
+      right:-250px;
+      bottom:-300px;
+      width:650px;
+      height:650px;
+      border:1px solid #ffffff15;
+      border-radius:50%;
+    }
+
+    .hero:after{
+      content:"";
+      position:absolute;
+      right:-145px;
+      bottom:-195px;
+      width:440px;
+      height:440px;
+      border:1px solid #ffffff12;
+      border-radius:50%;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      max-width:850px;
+    }
+
+    .eyebrow{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:var(--blue);
+      font-size:.62rem;
+      font-weight:800;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+
+    .eyebrow:before{
+      content:"";
+      width:29px;
+      height:2px;
+      background:currentColor;
+    }
+
+    .hero h1{
+      margin-top:22px;
+      color:#fff;
+      font-family:Manrope,sans-serif;
+      font-size:clamp(3.9rem,8.5vw,8.5rem);
+      line-height:.84;
+      letter-spacing:-.08em;
+      text-transform:uppercase;
+    }
+
+    .hero h1 span{
+      display:block;
+      color:var(--blue);
+    }
+
+    .hero-text{
+      max-width:600px;
+      margin-top:30px;
+      color:#b7c7ce;
+      font-size:.9rem;
+      line-height:1.85;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:11px;
+      margin-top:32px;
+    }
+
+    .hero-points{
+      display:flex;
+      flex-wrap:wrap;
+      gap:24px;
+      margin-top:34px;
+    }
+
+    .hero-points div{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      color:#d8e4e8;
+      font-size:.61rem;
+      font-weight:700;
+    }
+
+    .hero-points i{
+      width:7px;
+      height:7px;
+      border-radius:50%;
+      background:var(--blue);
+      box-shadow:0 0 0 5px #25b8e61c;
+    }
+
+    /* INTRO */
+
+    .intro{
+      padding:115px 0;
+      background:#fff;
+    }
+
+    .intro-grid{
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:85px;
+      align-items:center;
+    }
+
+    .image-frame{
+      height:590px;
+      position:relative;
+      overflow:hidden;
+      border-radius:5px;
+    }
+
+    .image-frame img{
+      height:100%;
+      object-fit:cover;
+    }
+
+    .image-label{
+      position:absolute;
+      left:20px;
+      bottom:20px;
+      padding:18px 20px;
+      background:var(--blue);
+      color:var(--navy);
+    }
+
+    .image-label strong{
+      display:block;
+      font-family:Manrope,sans-serif;
+      font-size:1rem;
+    }
+
+    .image-label span{
+      display:block;
+      margin-top:4px;
+      font-size:.54rem;
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+
+    .intro h2,
+    .section-title,
+    .local h2,
+    .contact h2{
+      margin-top:16px;
+      font-family:Manrope,sans-serif;
+      font-size:clamp(3rem,5.8vw,5.8rem);
+      line-height:.9;
+      letter-spacing:-.075em;
+      text-transform:uppercase;
+    }
+
+    .intro h2 span,
+    .section-title span,
+    .local h2 span,
+    .contact h2 span{
+      color:var(--blue2);
+    }
+
+    .intro-copy{
+      max-width:570px;
+      margin-top:24px;
+      color:var(--muted);
+      font-size:.84rem;
+      line-height:1.85;
+    }
+
+    .check-list{
+      display:grid;
+      gap:12px;
+      margin-top:28px;
+      list-style:none;
+    }
+
+    .check-list li{
+      display:flex;
+      align-items:center;
+      gap:11px;
+      font-size:.67rem;
+      font-weight:800;
+    }
+
+    .check-list li:before{
+      content:"✓";
+      width:22px;
+      height:22px;
+      display:grid;
+      place-items:center;
+      flex:none;
+      background:var(--blue);
+      border-radius:50%;
+      font-size:.65rem;
+    }
+
+    /* SERVICES */
+
+    .services{
+      padding:115px 0;
+      background:var(--paper);
+    }
+
+    .section-head{
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:50px;
+      margin-bottom:55px;
+    }
+
+    .section-head p{
+      max-width:430px;
+      color:var(--muted);
+      font-size:.8rem;
+      line-height:1.8;
+    }
+
+    .service-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+    }
+
+    .service{
+      min-height:320px;
+      position:relative;
+      overflow:hidden;
+      padding:31px;
+      background:#fff;
+      border:1px solid var(--line);
+      transition:.3s;
+    }
+
+    .service:after{
+      content:"";
+      position:absolute;
+      right:-65px;
+      bottom:-65px;
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      background:var(--ice);
+      transition:.35s;
+    }
+
+    .service:hover{
+      transform:translateY(-7px);
+      border-color:#a9d7e6;
+      box-shadow:0 25px 50px #07141d0c;
+    }
+
+    .service:hover:after{
+      transform:scale(1.5);
+    }
+
+    .service-number{
+      color:#8a989f;
+      font-size:.57rem;
+      font-weight:800;
+      letter-spacing:.13em;
+    }
+
+    .service-icon{
+      width:51px;
+      height:51px;
+      margin-top:38px;
+      display:grid;
+      place-items:center;
+      background:var(--navy);
+      color:var(--blue);
+      border-radius:4px;
+      font-size:1.1rem;
+    }
+
+    .service h3{
+      margin-top:20px;
+      font-family:Manrope,sans-serif;
+      font-size:1.4rem;
+      letter-spacing:-.04em;
+    }
+
+    .service p{
+      max-width:285px;
+      margin-top:10px;
+      color:var(--muted);
+      font-size:.68rem;
+      line-height:1.75;
+    }
+
+    /* SPLIT */
+
+    .split{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      min-height:650px;
+    }
+
+    .split-image{
+      min-height:650px;
+      background:
+        linear-gradient(#07141d22,#07141d22),
+        url("https://images.unsplash.com/photo-1599685315640-efc2c1b1c8c9?auto=format&fit=crop&w=1800&q=90") center/cover;
+    }
+
+    .split-copy{
+      padding:90px 11%;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      background:var(--navy);
+      color:#fff;
+    }
+
+    .split-copy h2{
+      margin-top:17px;
+      font-family:Manrope,sans-serif;
+      font-size:clamp(3rem,5.5vw,5.7rem);
+      line-height:.89;
+      letter-spacing:-.075em;
+      text-transform:uppercase;
+    }
+
+    .split-copy h2 span{
+      color:var(--blue);
+    }
+
+    .split-copy p{
+      max-width:490px;
+      margin-top:25px;
+      color:#a9bac2;
+      font-size:.8rem;
+      line-height:1.85;
+    }
+
+    .feature-list{
+      display:grid;
+      gap:13px;
+      margin-top:30px;
+      list-style:none;
+    }
+
+    .feature-list li{
+      display:flex;
+      gap:11px;
+      color:#dbe5e9;
+      font-size:.67rem;
+      font-weight:700;
+    }
+
+    .feature-list li:before{
+      content:"→";
+      color:var(--blue);
+      font-weight:900;
+    }
+
+    /* PROCESS */
+
+    .process{
+      padding:115px 0;
+      background:#fff;
+    }
+
+    .process-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      margin-top:58px;
+      border-top:1px solid var(--line);
+    }
+
+    .step{
+      padding:38px 30px;
+      border-right:1px solid var(--line);
+    }
+
+    .step:last-child{
+      border-right:0;
+    }
+
+    .step-num{
+      color:var(--blue2);
+      font-family:Manrope,sans-serif;
+      font-size:2.5rem;
+      font-weight:800;
+    }
+
+    .step h3{
+      margin-top:16px;
+      font-family:Manrope,sans-serif;
+      font-size:1.35rem;
+    }
+
+    .step p{
+      margin-top:10px;
+      color:var(--muted);
+      font-size:.68rem;
+      line-height:1.8;
+    }
+
+    /* LOCAL */
+
+    .local{
+      padding:115px 0;
+      background:var(--paper);
+    }
+
+    .local-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:75px;
+      align-items:center;
+    }
+
+    .local p{
+      max-width:500px;
+      margin-top:25px;
+      color:var(--muted);
+      font-size:.82rem;
+      line-height:1.85;
+    }
+
+    .local-points{
+      display:grid;
+      gap:13px;
+      margin-top:28px;
+    }
+
+    .local-points div{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-size:.67rem;
+      font-weight:800;
+    }
+
+    .local-points i{
+      width:8px;
+      height:8px;
+      flex:none;
+      border-radius:50%;
+      background:var(--blue);
+    }
+
+    .map-card{
+      min-height:470px;
+      position:relative;
+      overflow:hidden;
+      border:1px solid #d2dde1;
+      background-color:#dfe9e8;
+      background-image:
+        linear-gradient(30deg,transparent 47%,#ffffffaa 48%,#ffffffaa 52%,transparent 53%),
+        linear-gradient(110deg,transparent 47%,#ffffffaa 48%,#ffffffaa 52%,transparent 53%),
+        linear-gradient(#d0dcda 1px,transparent 1px),
+        linear-gradient(90deg,#d0dcda 1px,transparent 1px);
+      background-size:auto,auto,55px 55px,55px 55px;
+    }
+
+    .map-card:before{
+      content:"GRONINGEN";
+      position:absolute;
+      top:40%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      color:#98a9a7;
+      font-family:Manrope,sans-serif;
+      font-size:2rem;
+      font-weight:800;
+      letter-spacing:.12em;
+    }
+
+    .map-pin{
+      position:absolute;
+      top:51%;
+      left:50%;
+      width:62px;
+      height:62px;
+      display:grid;
+      place-items:center;
+      transform:translate(-50%,-50%) rotate(45deg);
+      background:var(--blue);
+      border-radius:50% 50% 50% 6px;
+      box-shadow:0 15px 35px #07141d25;
+    }
+
+    .map-pin span{
+      transform:rotate(-45deg);
+      font-size:1.1rem;
+      color:var(--navy);
+    }
+
+    .map-label{
+      position:absolute;
+      left:20px;
+      bottom:20px;
+      padding:17px 19px;
+      background:#fff;
+    }
+
+    .map-label strong{
+      display:block;
+      font-family:Manrope,sans-serif;
+      font-size:.78rem;
+    }
+
+    .map-label span{
+      display:block;
+      margin-top:3px;
+      color:var(--muted);
+      font-size:.56rem;
+    }
+
+    /* CTA */
+
+    .cta{
+      padding:100px 0;
+      background:var(--blue);
+    }
+
+    .cta-grid{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:50px;
+    }
+
+    .cta h2{
+      margin-top:15px;
+      font-family:Manrope,sans-serif;
+      font-size:clamp(3.5rem,7vw,7rem);
+      line-height:.85;
+      letter-spacing:-.08em;
+      text-transform:uppercase;
+      color:var(--navy);
+    }
+
+    .cta p{
+      max-width:400px;
+      color:#173c4a;
+      font-size:.8rem;
+      line-height:1.8;
+    }
+
+    /* CONTACT */
+
+    .contact{
+      padding:115px 0;
+      background:#fff;
+    }
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:.85fr 1.15fr;
+      gap:85px;
+      align-items:start;
+    }
+
+    .contact-intro{
+      max-width:490px;
+      margin-top:23px;
+      color:var(--muted);
+      font-size:.82rem;
+      line-height:1.85;
+    }
+
+    .contact-info{
+      display:grid;
+      gap:14px;
+      margin-top:30px;
+    }
+
+    .contact-item{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .contact-icon{
+      width:42px;
+      height:42px;
+      display:grid;
+      place-items:center;
+      flex:none;
+      background:var(--blue);
+      border-radius:4px;
+      font-weight:900;
+    }
+
+    .contact-item strong{
+      display:block;
+      font-size:.62rem;
+    }
+
+    .contact-item span{
+      display:block;
+      margin-top:3px;
+      color:var(--muted);
+      font-size:.64rem;
+    }
+
+    .form-box{
+      padding:40px;
+      background:var(--navy);
+    }
+
+    .form-box h3{
+      color:#fff;
+      font-family:Manrope,sans-serif;
+      font-size:2rem;
+      letter-spacing:-.05em;
+    }
+
+    .form-box > p{
+      margin-top:7px;
+      color:#83949d;
+      font-size:.68rem;
+    }
+
+    form{
+      display:grid;
+      gap:11px;
+      margin-top:26px;
+    }
+
+    .form-row{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:11px;
+    }
+
+    input,
+    textarea,
+    select{
+      width:100%;
+      padding:16px;
+      border:1px solid #ffffff17;
+      border-radius:3px;
+      outline:none;
+      background:#0c202c;
+      color:#fff;
+      font-size:.67rem;
+    }
+
+    input::placeholder,
+    textarea::placeholder{
+      color:#70838d;
+    }
+
+    select{
+      color:#9baeb6;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus{
+      border-color:var(--blue);
+    }
+
+    textarea{
+      min-height:125px;
+      resize:vertical;
+    }
+
+    /* FOOTER */
+
+    footer{
+      padding:55px 0 25px;
+      background:#040b10;
+      color:#fff;
+    }
+
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.4fr .6fr .6fr;
+      gap:60px;
+      padding-bottom:42px;
+    }
+
+    .footer-copy{
+      max-width:370px;
+      margin-top:17px;
+      color:#64737b;
+      font-size:.67rem;
+      line-height:1.8;
+    }
+
+    .footer-col h4{
+      color:var(--blue);
+      font-size:.57rem;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+
+    .footer-col a{
+      display:block;
+      margin-top:12px;
+      color:#7d8b92;
+      font-size:.65rem;
+    }
+
+    .footer-col a:hover{
+      color:#fff;
+    }
+
+    .footer-bottom{
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      padding-top:20px;
+      border-top:1px solid #ffffff0c;
+      color:#4c5a61;
+      font-size:.55rem;
+    }
+
+    /* MOBILE */
+
+    .mobile-bar{
+      display:none;
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(22px);
+      transition:opacity .7s ease,transform .7s ease;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:none;
+    }
+
+    @media(max-width:900px){
+      .nav-links,
+      .nav > .btn{
+        display:none;
+      }
+
+      .menu{
+        display:block;
+      }
+
+      .intro-grid,
+      .local-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
+      .service-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .split{
+        grid-template-columns:1fr;
+      }
+
+      .split-image{
+        min-height:470px;
+      }
+
+      .process-grid{
+        grid-template-columns:1fr;
+      }
+
+      .step{
+        border-right:0;
+        border-bottom:1px solid var(--line);
+      }
+
+      .step:last-child{
+        border-bottom:0;
+      }
+
+      .footer-grid{
+        grid-template-columns:1fr 1fr;
+      }
+    }
+
+    @media(max-width:620px){
+      .container{
+        width:calc(100% - 28px);
+      }
+
+      .top-strip{
+        min-height:34px;
+        font-size:.52rem;
+        padding:7px 10px;
+      }
+
+      header{
+        top:34px;
+      }
+
+      .nav{
+        height:74px;
+      }
+
+      .brand-mark{
+        width:40px;
+        height:40px;
+      }
+
+      .hero{
+        min-height:auto;
+        padding:130px 0 70px;
+      }
+
+      .hero h1{
+        font-size:3.65rem;
+      }
+
+      .hero-text{
+        font-size:.8rem;
+      }
+
+      .hero-actions{
+        display:grid;
+        grid-template-columns:1fr;
+      }
+
+      .hero-actions .btn{
+        width:100%;
+      }
+
+      .hero-points{
+        gap:12px;
+      }
+
+      section,
+      .intro,
+      .services,
+      .process,
+      .local,
+      .contact{
+        padding:82px 0;
+      }
+
+      .image-frame{
+        height:405px;
+      }
+
+      .section-head{
+        display:block;
+        margin-bottom:38px;
+      }
+
+      .section-head p{
+        margin-top:20px;
+      }
+
+      .service-grid{
+        grid-template-columns:1fr;
+      }
+
+      .service{
+        min-height:280px;
+      }
+
+      .split-image{
+        min-height:360px;
+      }
+
+      .split-copy{
+        padding:70px 24px;
+      }
+
+      .map-card{
+        min-height:340px;
+      }
+
+      .cta-grid{
+        display:block;
+      }
+
+      .cta p{
+        margin-top:25px;
+      }
+
+      .form-box{
+        padding:25px 18px;
+      }
+
+      .form-row{
+        grid-template-columns:1fr;
+      }
+
+      .footer-grid{
+        grid-template-columns:1fr;
+      }
+
+      .footer-bottom{
+        flex-direction:column;
+      }
+
+      .mobile-bar{
+        position:fixed;
+        z-index:100;
+        left:0;
+        right:0;
+        bottom:0;
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        background:#fff;
+        box-shadow:0 -12px 35px #07141d22;
+      }
+
+      .mobile-bar a{
+        min-height:59px;
+        display:grid;
+        place-items:center;
+        font-size:.56rem;
+        font-weight:900;
+        letter-spacing:.08em;
+        text-transform:uppercase;
+      }
+
+      .mobile-bar a:first-child{
+        background:var(--blue);
+        color:var(--navy);
+      }
+
+      .mobile-bar a:last-child{
+        background:var(--navy);
+        color:#fff;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-strip">
+    Professionele drukreiniging · Groningen & omgeving
+  </div>
+
+  <header>
+    <div class="container nav">
+
+      <a href="#" class="brand">
+        <div class="brand-mark">JC</div>
+        <div class="brand-name">
+          J.C. DRUKREINIGERS
+          <small>Drukreiniging Groningen</small>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#diensten">Diensten</a>
+        <a href="#werkwijze">Werkwijze</a>
+        <a href="#groningen">Groningen</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-blue">Offerte aanvragen</a>
+
+      <button class="menu" aria-label="Menu">☰</button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content reveal">
+
+          <div class="eyebrow">Groningen · Nederland</div>
+
+          <h1>
+            SCHOON<br>
+            WORDT<br>
+            <span>WEER ZICHTBAAR.</span>
+          </h1>
+
+          <p class="hero-text">
+            Professionele drukreiniging voor terrassen, bestrating
+            en buitenoppervlakken. J.C. Drukreinigers helpt woningen
+            en bedrijven in Groningen er weer verzorgd uit te zien.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-blue">
+              Vraag een offerte aan →
+            </a>
+            <a href="#diensten" class="btn btn-outline">
+              Bekijk diensten
+            </a>
+          </div>
+
+          <div class="hero-points">
+            <div><i></i>Groningen & omgeving</div>
+            <div><i></i>Particulier & zakelijk</div>
+            <div><i></i>Heldere offerte</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="container intro-grid">
+
+        <div class="image-frame reveal">
+          <img
+            src="https://images.unsplash.com/photo-1628744876497-eb30460be70f?auto=format&fit=crop&w=1400&q=90"
+            alt="Schone buitenruimte"
+            loading="lazy"
+          >
+
+          <div class="image-label">
+            <strong>J.C. Drukreinigers</strong>
+            <span>Groningen · Drukreiniging</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+
+          <div class="eyebrow">Een zichtbaar verschil</div>
+
+          <h2>
+            MINDER<br>
+            VUIL.<br>
+            <span>MEER UITSTRALING.</span>
+          </h2>
+
+          <p class="intro-copy">
+            Weer, regen, algen en dagelijks gebruik laten hun sporen
+            achter op bestrating en buitenoppervlakken. Een grondige
+            reiniging kan een buitenruimte direct een frissere uitstraling geven.
+          </p>
+
+          <p class="intro-copy">
+            J.C. Drukreinigers biedt een eenvoudige manier om uw
+            reinigingsklus te bespreken en een passende offerte aan te vragen.
+          </p>
+
+          <ul class="check-list">
+            <li>Professionele drukreiniging</li>
+            <li>Terrassen en bestrating</li>
+            <li>Lokale service in Groningen</li>
+            <li>Eenvoudig een offerte aanvragen</li>
+          </ul>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="services" id="diensten">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Onze diensten</div>
+            <h2 class="section-title">
+              WE MAKEN<br>
+              BUITEN<br>
+              <span>WEER NETJES.</span>
+            </h2>
+          </div>
+
+          <p>
+            Van bestrating tot terrassen: vertel ons wat er
+            gereinigd moet worden. We bekijken de klus en bespreken
+            de mogelijkheden.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service reveal">
+            <div class="service-number">01 / BUITEN</div>
+            <div class="service-icon">▦</div>
+            <h3>Bestrating</h3>
+            <p>
+              Laat bestrating er weer frisser en verzorgder uitzien
+              door opgebouwd vuil en aanslag te verwijderen.
+            </p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-number">02 / TERRAS</div>
+            <div class="service-icon">⌂</div>
+            <h3>Terrassen</h3>
+            <p>
+              Een grondige reiniging van het terras voor een
+              schonere en prettigere buitenruimte.
+            </p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-number">03 / OPPERVLAKKEN</div>
+            <div class="service-icon">✦</div>
+            <h3>Buitenoppervlakken</h3>
+            <p>
+              Verschillende harde oppervlakken kunnen door de tijd
+              heen vervuilen. Laat ze professioneel reinigen.
+            </p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-number">04 / WONING</div>
+            <div class="service-icon">◆</div>
+            <h3>Woning & Tuin</h3>
+            <p>
+              Voor buitenruimtes rondom woningen waar vuil en
+              weersinvloeden zichtbaar zijn geworden.
+            </p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-number">05 / ZAKELIJK</div>
+            <div class="service-icon">▥</div>
+            <h3>Zakelijke Panden</h3>
+            <p>
+              Een nette buitenkant draagt bij aan de uitstraling
+              van een bedrijfspand en entree.
+            </p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-number">06 / PROJECT</div>
+            <div class="service-icon">＋</div>
+            <h3>Andere Reiniging</h3>
+            <p>
+              Een specifieke klus in gedachten? Beschrijf wat u
+              wilt laten reinigen en we bespreken de mogelijkheden.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+
+      <div class="split-image"></div>
+
+      <div class="split-copy reveal">
+
+        <div class="eyebrow">Het verschil zie je</div>
+
+        <h2>
+          VAN VUIL<br>
+          NAAR <span>FRIS.</span>
+        </h2>
+
+        <p>
+          Aanslag en vuil kunnen een buitenruimte een verouderde
+          uitstraling geven. Door oppervlakken grondig te reinigen,
+          komt de oorspronkelijke uitstraling weer beter naar voren.
+        </p>
+
+        <ul class="feature-list">
+          <li>Schonere buitenoppervlakken</li>
+          <li>Een verzorgdere uitstraling</li>
+          <li>Professionele aanpak</li>
+          <li>Een eenvoudige offerteaanvraag</li>
+        </ul>
+
+      </div>
+
+    </section>
+
+    <section class="process" id="werkwijze">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Zo werkt het</div>
+            <h2 class="section-title">
+              DRIE STAPPEN.<br>
+              <span>KLAAR.</span>
+            </h2>
+          </div>
+
+          <p>
+            Geen ingewikkeld proces. Vertel ons wat u wilt laten
+            reinigen, bespreek de klus en ontvang een offerte.
+          </p>
+        </div>
+
+        <div class="process-grid">
+
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <h3>Vertel ons uw klus</h3>
+            <p>
+              Vul het formulier in en beschrijf kort wat er
+              gereinigd moet worden.
+            </p>
+          </article>
+
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <h3>Bespreek de mogelijkheden</h3>
+            <p>
+              We bekijken wat er nodig is en bespreken de
+              mogelijkheden voor uw project.
+            </p>
+          </article>
+
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <h3>Aan de slag</h3>
+            <p>
+              Na akkoord kan de reiniging worden ingepland en
+              wordt uw buitenruimte grondig aangepakt.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="local" id="groningen">
+      <div class="container local-grid">
+
+        <div class="reveal">
+
+          <div class="eyebrow">Lokaal in Groningen</div>
+
+          <h2>
+            GEWOON<br>
+            IN<br>
+            <span>GRONINGEN.</span>
+          </h2>
+
+          <p>
+            J.C. Drukreinigers is gevestigd aan Landstraat 6A
+            in Groningen en richt zich op drukreiniging voor
+            woningen en bedrijven in Groningen en omgeving.
+          </p>
+
+          <div class="local-points">
+            <div><i></i>Landstraat 6A, Groningen</div>
+            <div><i></i>Particuliere projecten</div>
+            <div><i></i>Zakelijke projecten</div>
+            <div><i></i>Drukreiniging en buitenoppervlakken</div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-dark">
+              Offerte aanvragen →
+            </a>
+          </div>
+
+        </div>
+
+        <div class="map-card reveal">
+          <div class="map-pin"><span>●</span></div>
+
+          <div class="map-label">
+            <strong>J.C. Drukreinigers</strong>
+            <span>Landstraat 6A · 9714 GR Groningen</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-grid">
+
+        <div class="reveal">
+          <div class="eyebrow" style="color:var(--navy)">Klaar voor een schonere buitenruimte?</div>
+
+          <h2>
+            LAAT HET<br>
+            WEER<br>
+            <strong>GOED ZIEN.</strong>
+          </h2>
+        </div>
+
+        <div class="reveal">
+          <p>
+            Vertel ons wat u wilt laten reinigen en vraag eenvoudig
+            een offerte aan voor uw project.
+          </p>
+
+          <a href="#contact" class="btn btn-dark" style="margin-top:25px">
+            Start uw aanvraag →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+
+        <div class="reveal">
+
+          <div class="eyebrow">Neem contact op</div>
+
+          <h2>
+            VERTEL ONS<br>
+            OVER UW<br>
+            <span>KLUS.</span>
+          </h2>
+
+          <p class="contact-intro">
+            Een terras, bestrating, buitenoppervlak of een andere
+            reinigingsklus? Stuur de details en we kunnen samen
+            bekijken wat er nodig is.
+          </p>
+
+          <div class="contact-info">
+
+            <div class="contact-item">
+              <div class="contact-icon">⌖</div>
+              <div>
+                <strong>Adres</strong>
+                <span>Landstraat 6A, 9714 GR Groningen</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✓</div>
+              <div>
+                <strong>Dienst</strong>
+                <span>Drukreiniging & buitenoppervlakken</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">€</div>
+              <div>
+                <strong>Offerte</strong>
+                <span>Vraag vrijblijvend naar de mogelijkheden</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="form-box reveal">
+
+          <h3>Offerte aanvragen</h3>
+          <p>Vertel ons kort wat u wilt laten reinigen.</p>
+
+          <form id="quoteForm">
+
+            <div class="form-row">
+              <input type="text" name="naam" placeholder="Uw naam" required>
+              <input type="tel" name="telefoon" placeholder="Telefoonnummer" required>
+            </div>
+
+            <input type="email" name="email" placeholder="E-mailadres">
+
+            <select name="dienst" required>
+              <option value="">Wat wilt u laten reinigen?</option>
+              <option>Bestrating</option>
+              <option>Terras</option>
+              <option>Buitenoppervlakken</option>
+              <option>Woning / tuin</option>
+              <option>Zakelijk pand</option>
+              <option>Anders</option>
+            </select>
+
+            <textarea name="bericht" placeholder="Vertel kort over uw klus..."></textarea>
+
+            <button type="submit" class="btn btn-blue">
+              Offerteaanvraag versturen →
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <a href="#" class="brand">
+            <div class="brand-mark">JC</div>
+            <div class="brand-name">
+              J.C. DRUKREINIGERS
+              <small>Drukreiniging Groningen</small>
+            </div>
+          </a>
+
+          <p class="footer-copy">
+            Professionele drukreiniging voor woningen, bedrijven
+            en buitenoppervlakken in Groningen.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Website</h4>
+          <a href="#diensten">Diensten</a>
+          <a href="#werkwijze">Werkwijze</a>
+          <a href="#groningen">Groningen</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="#contact">Offerte aanvragen</a>
+          <a href="#contact">Contactformulier</a>
+          <a href="#groningen">Locatie</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> J.C. Drukreinigers</span>
+        <span>Landstraat 6A · 9714 GR Groningen · Nederland</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#contact">Offerte aanvragen</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add("show");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12});
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    const menu = document.querySelector(".menu");
+    const navLinks = document.querySelector(".nav-links");
+
+    menu.addEventListener("click", () => {
+      const open = navLinks.dataset.open === "true";
+
+      if(open){
+        navLinks.removeAttribute("style");
+        navLinks.dataset.open = "false";
+        menu.textContent = "☰";
+      }else{
+        navLinks.dataset.open = "true";
+        navLinks.style.display = "flex";
+        navLinks.style.position = "absolute";
+        navLinks.style.top = "74px";
+        navLinks.style.left = "14px";
+        navLinks.style.right = "14px";
+        navLinks.style.padding = "24px";
+        navLinks.style.flexDirection = "column";
+        navLinks.style.alignItems = "flex-start";
+        navLinks.style.gap = "20px";
+        navLinks.style.background = "#07141d";
+        navLinks.style.border = "1px solid #ffffff12";
+        navLinks.style.boxShadow = "0 25px 60px #0008";
+        menu.textContent = "×";
+      }
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.removeAttribute("style");
+        navLinks.dataset.open = "false";
+        menu.textContent = "☰";
+      });
+    });
+
+    document.getElementById("quoteForm").addEventListener("submit", function(e){
+      e.preventDefault();
+
+      const button = this.querySelector("button");
+      const original = button.textContent;
+
+      button.textContent = "AANVRAAG ONTVANGEN ✓";
+      button.style.background = "#1595bd";
+
+      setTimeout(() => {
+        button.textContent = original;
+        button.style.background = "";
+        this.reset();
+      }, 3000);
+    });
+  </script>
+
+</body>
+</html>
